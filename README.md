@@ -9,7 +9,7 @@ A modern, animated website for exploring AI technologies including A2A, MCP, A2U
 - 🚀 Built with React, Vite, and Tailwind CSS
 - ✨ Smooth animations using Framer Motion
 - 📝 Blog structure ready for AI technology posts
-- 🔗 GitHub repository integration
+- Removed s gitub line
 
 ## Getting Started
 
